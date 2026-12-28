@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+
+    <!-- cdn link of bootstrap icon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <style>
+        /* 
+        types:
+        1. static position
+        2. relative position
+        3. absolute position
+            a. absolute to browser
+            b. absolute to parent
+        4. fixed position
+        5. sticky position
+
+        cdn link
+        */
+        * {
+            margin: 0;
+        }
+
+        .container {
+            width: 300px;
+            height: 300px;
+            background-color: red;
+            position: relative;
+            /* top, right, bottom, left */
+            right: 50px;
+        }
+
+        .parent {
+            width: 500px;
+            height: 800px;
+            background-color: black;
+            position: relative;
+        }
+
+        .absolute {
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+            position: absolute;
+            right: 0;
+            bottom: 0;
+        }
+
+        .circle {
+            width: 10px;
+            height: 10px;
+            background-color: red;
+            border-radius: 50%;
+        }
+
+        .parent {
+            width: 600px;
+            height: 600px;
+            background-color: red;
+            position: relative;
+        }
+
+        .previous {
+            height: 50px;
+            width: 50px;
+            background-color: blue;
+            position: absolute;
+            bottom: 0;
+        }
+
+        i {
+            font-size: 50px;
+        }
+
+        .circle1 {
+            width: 30px;
+            height: 30px;
+            background-color: white;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+        }
+
+        .fixed {
+            width: 100%;
+            height: 50px;
+            background-color: blue;
+            position: fixed;
+            z-index: 1;
+        }
+
+        .sticky {
+            width: 100%;
+            height: 50px;
+            background-color: green;
+            position: sticky;
+            top: 0px;
+            z-index: 2;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="fixed"></div>
+    <!-- <div class="relative">
+        <div class="child1"></div>
+        <div class="child2"></div>
+    </div> -->
+    <!-- <div class="container">test</div> -->
+    <!-- <div class="parent">
+        <div class="absolute">absolute division</div>
+    </div> -->
+
+    <!-- <i class="bi bi-arrow-left-short"></i>
+    <div class="circle"></div> -->
+
+    <div class="parent">
+        <div class="previous"><i class="bi bi-arrow-left-short"></i></div>
+        <div class="next"></div>
+        <div class="circle1"></div>
+        <div class="circle2"></div>
+        <div class="circle3"></div>
+    </div>
+    <div class="sticky"></div>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa necessitatibus quas officia, accusamus nobis, unde
+        consectetur sapiente exercitationem blanditiis omnis beatae fugiat dolorum facere quia magnam cupiditate
+        similique. Corrupti distinctio alias nesciunt nemo sed laboriosam, minima voluptatum sit sequi impedit qui
+        temporibus obcaecati autem, debitis cupiditate ut. Sed aperiam repudiandae facere quidem accusantium. Laborum,
+        officiis quasi suscipit, nam veniam rerum doloremque praesentium soluta similique corporis repellendus ex sit
+        quod incidunt dicta aliquam eos amet maiores iusto velit numquam. Saepe molestiae officiis cum ipsa at
+        consequuntur corrupti praesentium, necessitatibus veritatis blanditiis reiciendis soluta deserunt voluptas
+        asperiores commodi provident delectus voluptatibus assumenda vitae. Amet enim iure consequatur voluptas veniam
+        unde magnam? Illo earum fuga repellat perspiciatis minima nisi facilis laboriosam veniam soluta! Nesciunt
+        consequatur ipsa enim aliquid tempore quidem, maiores fugiat quae quisquam ipsum reiciendis dignissimos sed
+        doloremque commodi atque dolor ut illum neque aspernatur reprehenderit! Ut quod, repudiandae dolore veniam
+        aliquid ipsum molestias, porro aliquam saepe obcaecati nemo? Quod laborum mollitia est ab. Dolorum provident
+        error in quis fugiat vitae eligendi consequuntur officia culpa excepturi beatae neque enim tenetur sed a dolor,
+        praesentium illo non fuga ut. Fugiat odit, perferendis natus dignissimos assumenda dolores quasi corrupti nobis
+        similique alias eos explicabo ex! Nostrum laboriosam eveniet, quaerat tempore quibusdam consequuntur hic tempora
+        exercitationem odit dolores veniam rem odio laborum ullam perferendis accusamus. Necessitatibus cumque commodi
+        provident iusto, in maxime nulla dolore excepturi, animi laborum dolores quas quaerat totam quae ipsa? Ratione
+        natus officiis reprehenderit labore aut impedit ex sed, a eum magnam saepe dignissimos vero molestias numquam
+        blanditiis! Doloribus, assumenda non officia nihil minus deleniti excepturi voluptatibus incidunt natus dolor,
+        repellendus earum ipsa iste laboriosam eligendi vel placeat maiores? Ipsam, reprehenderit. Veritatis et ratione
+        quam! Voluptatem, ipsum? Illum a aut ea totam, hic animi corporis. Nobis assumenda aliquid nisi blanditiis
+        possimus culpa, dolorum illum minus soluta nesciunt sequi sit veniam dolorem rerum tempora minima dolor vero.
+        Labore facere suscipit consequatur tempora velit commodi, nostrum voluptatibus molestias asperiores, sapiente
+        temporibus facilis totam accusantium esse mollitia aliquam quisquam quidem excepturi unde eaque similique rerum
+        iusto error? Molestias corporis expedita rerum quia, iusto sed officiis aut labore suscipit repudiandae dolorum
+        voluptas cumque ex maiores. Dolore molestiae est, architecto voluptas aperiam minima repellendus blanditiis
+        quibusdam doloribus asperiores obcaecati corporis eius? Laboriosam recusandae adipisci odit quaerat voluptatibus
+        pariatur repellendus impedit nobis itaque repellat ipsa ratione aperiam repudiandae vel totam ducimus autem
+        deleniti, quam rem quos minima nulla eius omnis atque. Ad nulla libero sed non incidunt neque. Cum laboriosam
+        asperiores, aut placeat neque alias voluptatibus corrupti assumenda quas ipsa quod magni dolores perspiciatis
+        delectus repellendus possimus officia eum odit repudiandae est molestiae! Modi dolor consequatur labore cum
+        laborum, officiis sequi vero cupiditate. Ullam, voluptatibus, perferendis dolor doloremque quae a maiores optio
+        minima laborum maxime, rerum inventore nobis quo esse. Suscipit inventore facilis accusantium nulla, facere aut,
+        in eius quod quos sunt quae rem corporis, sapiente ut voluptates necessitatibus nisi quas officia! Voluptatibus
+        fugiat, dolorem odio quaerat minima quia iure, mollitia voluptatem natus aliquid earum necessitatibus.
+        Repellendus, maiores?</p>
+</body>
+
+</html>

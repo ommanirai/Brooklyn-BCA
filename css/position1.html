@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style>
+        /* type of position
+        1. static position
+        2. relative position
+        3. absolute position
+            a. absolute to root/browser
+            b. absoute to parent
+        4. fixed position
+        5. sticky position
+        
+        */
+        *{
+            margin: 0;
+        }
+        .test{
+            width: 600px;
+            height: 600px;
+            background-color: blue;
+            position: relative;
+            /* top, right, bottom, left */
+            /* bottom: 0;
+            right: 0; */
+        }
+        .child{
+            width: 150px;
+            height: 150px;
+            background-color: red;
+            position: absolute;
+            right: 0;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="test">
+        <div class="child">child division</div>
+    </div>
+</body>
+</html>

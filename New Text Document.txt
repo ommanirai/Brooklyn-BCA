@@ -1,0 +1,26 @@
+crud
+c => creae
+r => read
+u => update
+d => delete
+
+command prompt:
+folder
+files
+
+to change path:
+cd ..
+cd folder_name
+
+Read => dir
+create => mkdir new_folder_name
+update => ren old_folder_name new_folder_name
+delete => rmdir folder_name
+
+
+crud operation of file:
+create => type null > file.txt
+read => type file.txt
+update => notepad file.txt
+delete => del file.txt
+
